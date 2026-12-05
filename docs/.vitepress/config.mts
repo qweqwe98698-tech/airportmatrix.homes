@@ -667,6 +667,7 @@ export default defineConfig({
           text: '🌐 SEO / GEO 深度研究矩阵',
           items: [
             { text: '矩阵文献库总览', link: '/matrix/' },
+            { text: '2026 跨境骨干协议与全球专线链路调优进阶实战', link: '/matrix/advanced-cross-border-network-optimization-mxa8yvz1' },
             { text: '2026 跨境网络协议与全球骨干专线链路调优进阶实战', link: '/matrix/advanced-cross-border-network-optimization-mx51a9yh' },
             { text: '2026 跨境网络协议与全球骨干专线链路调优进阶实战', link: '/matrix/advanced-cross-border-network-optimization-mx1nnfi7' },
             { text: '2026 跨境骨干协议与专线链路调优进阶实战', link: '/matrix/advanced-cross-border-network-optimization-mww03l2b' },
